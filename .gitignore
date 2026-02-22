@@ -1,0 +1,7 @@
+venv/
+venv2/
+__pycache__/
+*.pyc
+local_vectordb/
+audit_log.db
+.DS_Store
