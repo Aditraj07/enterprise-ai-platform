@@ -57,5 +57,5 @@ SQLite Audit Log + ChromaDB Vector Store
 ```
 
 ## Author
-Aditya Raj — AI & Data Analyst
+Aditya Raj — AI Engineer 
 GitHub: https://github.com/Aditraj07
